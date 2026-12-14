@@ -151,10 +151,10 @@ const coreProducts: Product[] = [
   {
     category: "generator",
     slug: "lister-petter-generator-7-60kva",
-    name_en: "Lister Petter Generator 7–60 kVA",
-    name_ar: "مولد ليستر بيتر 7–60 كيلو فولت أمبير",
-    kva_min: 7,
-    kva_max: 60,
+    name_en: "Lister Petter Generator 10–66 kVA",
+    name_ar: "مولد ليستر بيتر 10–66 كيلو فولت أمبير",
+    kva_min: 10,
+    kva_max: 66,
     engine_brand: "Lister Petter",
     fuel_type: "diesel",
     description_en:
@@ -162,7 +162,7 @@ const coreProducts: Product[] = [
     description_ar:
       "مولدات صغيرة بمحركات ليستر بيتر مصممة للتشغيل الطويل بصيانة قليلة، خيار مجرب للمزارع ومواقع الاتصالات والورش والمواقع البعيدة.",
     specs: [
-      s("Power range", "نطاق القدرة", "7 – 60 kVA", "7 – 60 ك.ف.أ"),
+      s("Power range", "نطاق القدرة", "10 – 66 kVA", "10 – 66 ك.ف.أ"),
       s("Engine", "المحرك", "Lister Petter industrial diesel", "ليستر بيتر ديزل صناعي"),
       ...genCommon("400/230 V 3-phase or 230 V single-phase, 50 Hz", "400/230 فولت 3 أطوار أو 230 فولت طور واحد، 50 هرتز"),
     ],
