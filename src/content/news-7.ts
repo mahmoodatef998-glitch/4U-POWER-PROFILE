@@ -46,7 +46,7 @@ The common steps are **10, 15, 20, 30, 40, 50, 60, 80, 100, 125, 150, 200, 250, 
 | 2000 kVA | 1,600 kW | 2,887 A | 3,200 A | about 312 L/h |
 | 2500 kVA | 2,000 kW | 3,608 A | 4,000 A | about 390 L/h |
 
-Fuel figures are planning values (about 0.25 litres per kWh at load); each model's datasheet gives its own measured curve. The full chart for every step, with tank sizes for 8 and 24 hours, is on our [generator sizes](/en/generators/sizes) page, and the [fuel consumption chart](/en/news/generator-fuel-consumption-chart) shows real datasheet figures — for example the [200 kva generator fuel consumption per hour](/en/news/generator-fuel-consumption-chart).
+Fuel figures are planning values (about 0.25 litres per kWh at load); each model's datasheet gives its own measured curve. The full chart for every step, with tank sizes for 8 and 24 hours, is on our [diesel generator size chart](/en/generators/sizes) page, and the [fuel consumption chart](/en/news/generator-fuel-consumption-chart) shows real datasheet figures — for example the [200 kva generator fuel consumption per hour](/en/news/generator-fuel-consumption-chart).
 
 ## What each size band is used for
 
@@ -100,7 +100,7 @@ We supply sets across the whole chart on Perkins, Cummins, Baudouin, Kubota and 
 | 2000 ك.ف.أ | 1,600 ك.و | 2,887 أمبير | 3,200 أمبير | حوالي 312 لتر/ساعة |
 | 2500 ك.ف.أ | 2,000 ك.و | 3,608 أمبير | 4,000 أمبير | حوالي 390 لتر/ساعة |
 
-أرقام الوقود قيم تخطيطية (حوالي 0.25 لتر لكل كيلوواط ساعة تحت الحمل)، ولكل موديل منحنى مقاس في الداتاشيت الخاص به. الجدول الكامل لكل الدرجات، مع سعة الخزان لـ 8 و24 ساعة، موجود في صفحة [أحجام المولدات](/ar/generators/sizes)، ويعرض [جدول استهلاك الوقود](/ar/news/generator-fuel-consumption-chart) أرقام الداتاشيت الفعلية، ومنها [استهلاك وقود مولد 200 ك.ف.أ في الساعة](/ar/news/generator-fuel-consumption-chart).
+أرقام الوقود قيم تخطيطية (حوالي 0.25 لتر لكل كيلوواط ساعة تحت الحمل)، ولكل موديل منحنى مقاس في الداتاشيت الخاص به. الجدول الكامل لكل الدرجات، مع سعة الخزان لـ 8 و24 ساعة، موجود في صفحة [جدول أحجام مولدات الديزل](/ar/generators/sizes)، ويعرض [جدول استهلاك الوقود](/ar/news/generator-fuel-consumption-chart) أرقام الداتاشيت الفعلية، ومنها [استهلاك وقود مولد 200 ك.ف.أ في الساعة](/ar/news/generator-fuel-consumption-chart).
 
 ## استخدامات كل فئة من الأحجام
 

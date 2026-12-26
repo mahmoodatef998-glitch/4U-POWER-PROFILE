@@ -34,6 +34,7 @@ const SIZE_GUIDES: Record<number, string> = {
   300: "300-kva-generator-guide",
   1000: "1000-kva-generator-specifications",
   1250: "1250-kva-generator-guide",
+  2000: "2000-kva-generator-guide",
 };
 
 const n0 = (v: number, ar: boolean) => new Intl.NumberFormat(ar ? "ar-AE-u-nu-latn" : "en-AE").format(v);

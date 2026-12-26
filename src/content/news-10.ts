@@ -4,6 +4,7 @@ import type { NewsPost } from "@/lib/types";
  * Week of 28 Dec 2026: written from real Google searches (Search Console snapshot of 26 Dec) —
  * "50 kva diesel generator" / "50 kw diesel generator", "server room generator system" / "generator for server room",
  * "diesel generator uae" / "diesel generator dubai" / "diesel generator supplier in uae".
+ * Extra, 26 Dec: "2000 kva generator" (Google was showing the Cummins 20–500 kVA and 2500 kVA pages for it).
  */
 export const newsPart10: NewsPost[] = [
   {
@@ -353,5 +354,129 @@ We supply diesel generators, ATS panels and switchgear across the UAE, and expor
 ## مولدات الديزل في كل الإمارات
 
 نورّد مولدات الديزل ولوحات ATS ولوحات الكهرباء في كل الإمارات، ونصدّر إلى السعودية والعراق. وإذا كنت تبحث عن [مولدات ديزل في دبي](/ar/locations/dubai) أو [موردي المولدات في الشارقة](/ar/markets/uae)، فأرسل قائمة الأحمال وتفاصيل الموقع على الواتساب وسنرسل لك عرض السعر خلال 24 ساعة. وتبحث عن ماركة معينة؟ اطلع على موديلات [مولدات ليستر بيتر في دبي](/ar/models/4u-l125) أو [مولدات بيركنز](/ar/perkins-diesel-generators).`,
+  },
+  {
+    slug: "2000-kva-generator-guide",
+    title_en: "2000 kVA Generator: Specifications, Models, Fuel Use and Size",
+    title_ar: "مولد 2000 ك.ف.أ: المواصفات والموديلات واستهلاك الوقود والأبعاد",
+    meta_title_en: "2000 kVA Generator: Specs, Models & Fuel Use | 4U Power",
+    meta_title_ar: "مولد 2000 كيلو فولت أمبير: المواصفات والموديلات | فور يو",
+    excerpt_en:
+      "2000 kVA generator guide: kW and amps, Perkins 4016 and Cummins QSK60 models, open and containerised size and weight, fuel use per hour and ATS sizing.",
+    excerpt_ar:
+      "دليل مولد 2000 ك.ف.أ: الكيلوواط والأمبير، موديلات بيركنز 4016 وكمنز QSK60، أبعاد ووزن المولد المفتوح وداخل الحاوية، استهلاك الوقود بالساعة ومقاس لوحة ATS.",
+    cover_image: "/images/products/generator-container-2000kva-4u.webp",
+    published_at: "2026-12-26T06:00:00Z",
+    is_published: true,
+    body_en: `A 2000 kVA generator is the largest single set most UAE projects install: data centres, hospitals, factories, malls and towers that need the whole building backed up. At this size the questions change from "which engine?" to "how do we move it, feed it and connect it?". Here is what a 2000 kVA generator delivers and what it takes on site.
+
+## 2000 kVA generator in kW and amps
+
+At the standard **0.8 power factor**, 2000 kVA gives **1600 kW**.
+
+| Rating | Power | Full-load current at 400 V |
+| --- | --- | --- |
+| 2000 kVA prime | 1600 kW | about 2,890 A |
+| 2250 kVA standby | 1800 kW | about 3,250 A |
+
+That current needs an ACB sized for the standby current and an [ATS panel from our 630–4000 A range](/en/products/ats-panel-630a-4000a). If your load list says **2000 kW**, you need 2000 ÷ 0.8 = **2500 kVA**: see the [2500 kVA generators](/en/generators/2500-kva). Every step is in the chart of [standard generator sizes kva](/en/generators/sizes).
+
+## 2000 kVA generator models
+
+All of these are 16-cylinder V engines with electronic governing, a Deep Sea controller and a 4U · Leroy-Somer | Stamford alternator:
+
+| Model | Prime / standby | Engine | Size | Leroy-Somer frame |
+| --- | --- | --- | --- | --- |
+| [4U-P2000](/en/models/4u-p2000) | 2000 / 2250 kVA | Perkins 4016-61TRG2 | 61.1 L | LSA 52.3 S6 |
+| [4U-C2047](/en/models/4u-c2047) | 2047 / 2250 kVA | Cummins QSK60-G4 | 60.2 L | LSA50.2 S6 |
+| [4U-P1850](/en/models/4u-p1850) | 1850 / 2000 kVA | Perkins 4016-61TRG1 | 61.1 L | LSA 52.3 S5 |
+
+The Perkins 4U-P1850 is a 2000 kVA **standby** set. For a plant that runs for long hours at 2000 kVA, choose a 2000 kVA prime model.
+
+## 2000 kVA generator dimensions and weight
+
+| Version | Length × width × height | Weight |
+| --- | --- | --- |
+| Perkins 4U-P2000, open | 5,890 × 2,500 × 2,965 mm | 14,600 kg |
+| Perkins 4U-P2000, 12 m custom container | — | 19,900 kg |
+| Cummins 4U-C2047, open | 6,140 × 2,885 × 3,540 mm | — |
+| Cummins 4U-C2047, container | 12,000 × 3,600 × 4,400 mm | 26,900 kg |
+
+The datasheets give 88 dB(A) at 7 m. A set this size needs a crane and heavy transport, a reinforced foundation, a clear route for the trailer, airflow for the radiator and exhaust routed away from the building. Plan the room or yard with your consultant before ordering.
+
+## Fuel consumption of a 2000 kVA generator
+
+From our datasheets:
+
+| Model | 50% load | 75% load | 100% prime load |
+| --- | --- | --- | --- |
+| Perkins 4U-P2000 | 210 L/h | 316 L/h | 434 L/h |
+| Cummins 4U-C2047 | 200 L/h | 291 L/h | 394 L/h |
+| Perkins 4U-P1850 | 155 L/h | 277 L/h | 383 L/h |
+
+At 75% load a 2000 kVA set burns over 7,000 litres a day, so fuel storage and refuelling are planned with the set. See the [generator consumption per hour](/en/news/generator-fuel-consumption-chart) chart for other sizes.
+
+## One 2000 kVA set or two 1000 kVA sets?
+
+Two [1000 kVA generators](/en/news/1000-kva-generator-specifications) on a [generator synchronizing panel](/en/products/generator-synchronizing-panel) give the same capacity with redundancy: if one set is in service, the other still carries the essential load, and at light load only one runs. One 2000 kVA set is simpler and takes less space. For pricing the smaller option, see the [1000 kva diesel generator price](/en/generators/1000-kva) page.
+
+## Order a 2000 kVA generator
+
+Every set comes with a Deep Sea controller, a 4U · Leroy-Somer | Stamford alternator and a 12-month / 1,000-hour warranty. See all [2000 kVA generator](/en/generators/2000-kva) models and request a quote, or send your load schedule on WhatsApp and we will confirm the size and the ATS.`,
+    body_ar: `مولد 2000 ك.ف.أ هو أكبر مولد منفرد تركبه أغلب المشاريع في الإمارات: مراكز البيانات والمستشفيات والمصانع والمولات والأبراج التي تحتاج دعم المبنى كاملاً. وفي هذا المقاس يتغير السؤال من "أي محرك؟" إلى "كيف ننقله ونغذيه بالوقود ونوصله؟". إليك ما يعطيه مولد 2000 ك.ف.أ وما يحتاجه في الموقع.
+
+## مولد 2000 ك.ف.أ بالكيلوواط والأمبير
+
+عند **معامل القدرة القياسي 0.8** يعطي مولد 2000 ك.ف.أ **1600 كيلوواط**.
+
+| القدرة | الكيلوواط | تيار الحمل الكامل على 400 فولت |
+| --- | --- | --- |
+| 2000 ك.ف.أ Prime | 1600 ك.و | حوالي 2,890 أمبير |
+| 2250 ك.ف.أ Standby | 1800 ك.و | حوالي 3,250 أمبير |
+
+هذا التيار يحتاج قاطع ACB بمقاس تيار القدرة الاحتياطية و[لوحة ATS من فئة 630–4000 أمبير](/ar/products/ats-panel-630a-4000a). وإذا كانت قائمة الأحمال **2000 كيلوواط**، فأنت تحتاج 2000 ÷ 0.8 = **2500 ك.ف.أ**، أي انظر إلى [مولدات 2500 ك.ف.أ](/ar/generators/2500-kva). وتجد كل المقاسات في جدول [أحجام المولدات القياسية بالكيلو فولت أمبير](/ar/generators/sizes).
+
+## موديلات مولد 2000 ك.ف.أ
+
+كلها محركات V بـ 16 أسطوانة مع تنظيم إلكتروني للسرعة ووحدة تحكم Deep Sea ومولد تيار 4U · Leroy-Somer | Stamford:
+
+| الموديل | Prime / Standby | المحرك | السعة | إطار Leroy-Somer |
+| --- | --- | --- | --- | --- |
+| [4U-P2000](/ar/models/4u-p2000) | 2000 / 2250 ك.ف.أ | بيركنز 4016-61TRG2 | 61.1 لتر | LSA 52.3 S6 |
+| [4U-C2047](/ar/models/4u-c2047) | 2047 / 2250 ك.ف.أ | كمنز QSK60-G4 | 60.2 لتر | LSA50.2 S6 |
+| [4U-P1850](/ar/models/4u-p1850) | 1850 / 2000 ك.ف.أ | بيركنز 4016-61TRG1 | 61.1 لتر | LSA 52.3 S5 |
+
+مولد بيركنز 4U-P1850 قدرته 2000 ك.ف.أ **احتياطي (Standby)** فقط. وللمحطة التي تعمل ساعات طويلة على 2000 ك.ف.أ اختر موديلاً قدرته 2000 ك.ف.أ Prime.
+
+## أبعاد ووزن مولد 2000 ك.ف.أ
+
+| النوع | الطول × العرض × الارتفاع | الوزن |
+| --- | --- | --- |
+| بيركنز 4U-P2000، مفتوح | 5,890 × 2,500 × 2,965 مم | 14,600 كجم |
+| بيركنز 4U-P2000، حاوية مخصصة 12 متراً | — | 19,900 كجم |
+| كمنز 4U-C2047، مفتوح | 6,140 × 2,885 × 3,540 مم | — |
+| كمنز 4U-C2047، حاوية | 12,000 × 3,600 × 4,400 مم | 26,900 كجم |
+
+مستوى الصوت في الداتاشيت 88 ديسيبل على بعد 7 أمتار. ومولد بهذا الحجم يحتاج رافعة ونقلاً ثقيلاً، وأساساً خرسانياً مسلحاً، وطريقاً واضحاً للشاحنة، ومساحة لدخول هواء الرادياتير، وعادماً بعيداً عن المبنى. خطط للغرفة أو الساحة مع الاستشاري قبل الطلب.
+
+## استهلاك الوقود لمولد 2000 ك.ف.أ
+
+حسب الداتاشيت لدينا:
+
+| الموديل | حمل 50% | حمل 75% | الحمل الأساسي الكامل |
+| --- | --- | --- | --- |
+| بيركنز 4U-P2000 | 210 لتر/ساعة | 316 لتر/ساعة | 434 لتر/ساعة |
+| كمنز 4U-C2047 | 200 لتر/ساعة | 291 لتر/ساعة | 394 لتر/ساعة |
+| بيركنز 4U-P1850 | 155 لتر/ساعة | 277 لتر/ساعة | 383 لتر/ساعة |
+
+عند حمل 75% يستهلك مولد 2000 ك.ف.أ أكثر من 7,000 لتر في اليوم، لذلك يُخطط لتخزين الوقود وإعادة التزود مع المولد نفسه. وللمقاسات الأخرى راجع [جدول استهلاك المولد في الساعة](/ar/news/generator-fuel-consumption-chart).
+
+## مولد واحد 2000 ك.ف.أ أم مولدان 1000 ك.ف.أ؟
+
+مولدان [1000 ك.ف.أ](/ar/news/1000-kva-generator-specifications) على [لوحة تزامن المولدات](/ar/products/generator-synchronizing-panel) يعطيان نفس القدرة مع احتياطية: إذا كان أحدهما في الصيانة، يحمل الآخر الأحمال الأساسية، وعند الحمل الخفيف يعمل واحد فقط. أما المولد الواحد 2000 ك.ف.أ فأبسط ويأخذ مساحة أقل. ولأسعار الخيار الأصغر راجع صفحة [سعر مولد ديزل 1000 ك.ف.أ](/ar/generators/1000-kva).
+
+## اطلب مولد 2000 ك.ف.أ
+
+كل مولد يأتي مع وحدة تحكم Deep Sea ومولد تيار 4U · Leroy-Somer | Stamford وضمان 12 شهراً أو 1,000 ساعة. اطلع على كل موديلات [مولد 2000 ك.ف.أ](/ar/generators/2000-kva) واطلب عرض سعر، أو أرسل جدول الأحمال على الواتساب وسنؤكد لك المقاس ولوحة ATS.`,
   },
 ];

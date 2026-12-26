@@ -17,11 +17,11 @@ export const revalidate = 86400;
 const COPY = {
   title: { en: "Standard generator sizes in kVA: size chart with kW, amps & fuel", ar: "أحجام المولدات الكهربائية القياسية: جدول الكيلو فولت أمبير والكيلوواط والوقود" },
   intro: {
-    en: "Every standard diesel generator size from 10 to 2500 kVA in one chart: running kW, typical use, full-load current at 400 V, matching ATS panel and diesel use per hour — click a size for specs and a quote within 24 hours.",
+    en: "Diesel generator size chart with every standard size from 10 to 2500 kVA in one table: running kW, typical use, full-load current at 400 V, matching ATS panel and diesel use per hour — click a size for specs and a quote within 24 hours.",
     ar: "كل أحجام مولدات الديزل القياسية من 10 إلى 2500 ك.ف.أ في جدول واحد: القدرة بالكيلوواط والاستخدام المعتاد وتيار الحمل الكامل عند 400 فولت ولوحة ATS المناسبة واستهلاك الديزل في الساعة. اختر الحجم لترى المواصفات وتحصل على عرض سعر خلال 24 ساعة.",
   },
   faqTitle: { en: "What are the standard generator sizes?", ar: "ما هي أحجام المولدات القياسية؟" },
-  seoTitle: { en: "Generator Sizes in kVA: Standard kVA List & Size Chart | UAE", ar: "أحجام المولدات الكهربائية بالكيلو فولت أمبير: جدول المقاسات" },
+  seoTitle: { en: "Diesel Generator Size Chart: Standard Generator Sizes in kVA", ar: "أحجام المولدات الكهربائية بالكيلو فولت أمبير: جدول المقاسات" },
   seoDesc: {
     en: "Standard diesel generator sizes 10–2500 kVA: full kVA list and size chart with kW, amps, ATS and fuel L/h. UAE generator supplier, quote in 24 hours.",
     ar: "جدول أحجام مولدات الديزل القياسية من 10 إلى 2500 ك.ف.أ مع الكيلوواط والأمبير ولوحة ATS واستهلاك الديزل بالساعة. مورد في الإمارات وعرض سعر خلال 24 ساعة.",
