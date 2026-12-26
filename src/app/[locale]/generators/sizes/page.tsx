@@ -2,6 +2,7 @@ import { Calculator, MessageSquareText } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CtaBanner } from "@/components/cta-banner";
 import { FaqBlock } from "@/components/faq-block";
+import { DatasheetGate } from "@/components/datasheet-gate";
 import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
 import type { Faq } from "@/content/faq";
@@ -164,6 +165,23 @@ export default async function SizesPage({ params }: { params: Promise<{ locale: 
               ? "قدرات احتياطية، قيم تقريبية عند معامل قدرة 0.8 وجهد 400 فولت؛ تُؤكَّد الأرقام حسب موديل المحرك في عرض السعر."
               : "Standby ratings; approximate values at 0.8 pf and 400 V, confirmed for the chosen engine model in your quotation."}
           </p>
+          <div className="mt-6 max-w-xl">
+            <DatasheetGate
+              slug="size-chart"
+              productName={ar ? "جدول أحجام مولدات الديزل" : "Diesel generator size chart"}
+              href={`/downloads/4u-diesel-generator-size-chart-${locale}.pdf`}
+              cta={ar ? "حمّل جدول الأحجام (PDF)" : "Download this size chart (PDF)"}
+              title={ar ? "حمّل جدول الأحجام" : "Get the size chart"}
+              body={
+                ar
+                  ? "أدخل اسمك ورقم الواتساب ويُفتح ملف PDF فوراً، صفحة واحدة بكل المقاسات من 10 إلى 2500 ك.ف.أ لمشاركتها مع الاستشاري أو المقاول."
+                  : "Enter your name and WhatsApp number and the PDF opens instantly: one page with every size from 10 to 2500 kVA, ready to share with your consultant or contractor."
+              }
+              submit={ar ? "افتح جدول الأحجام" : "Open the size chart"}
+              ready={ar ? "جدول الأحجام جاهز" : "Your size chart is ready"}
+              openLabel={ar ? "افتح ملف PDF" : "Open the PDF"}
+            />
+          </div>
         </div>
       </section>
 
