@@ -17,10 +17,10 @@ displaced moves to the backlog below.
 | 7 (23–26 Nov) | Neighbourhood (ambeer) generators in Iraq | Hotels & commercial buildings | How to read a generator datasheet |
 | 8 (30 Nov–3 Dec) | Used vs new generator | MDB & generator integration | Light towers: diesel or solar |
 | 9 (7–10 Dec) | BESS + generator fuel savings | Schools & mosques | The alternator explained |
-| 10 (14–17 Dec) | 🔎 10 kVA diesel generator ("10 kva diesel generator for sale", "10 kva diesel generator", "10 kva diesel generator price") | 🔎 Capacitor bank panel / PFC ("لوحة مكثفات") | 🔎 40 kVA generator ("generator 40 kva", "40 kva generator") |
-| 11 (21–24 Dec) | Chinese engine generators: worth it? | Data centres: generator + UPS | AMF controllers: Deep Sea vs ComAp |
-| 12 (28–31 Dec) | Choosing a generator supplier in the UAE | Generator buying guide 2027 | 30 generator FAQs |
+| 10 (14–17 Dec) | ✅ 🔎 10 kVA diesel generator ("10 kva diesel generator for sale", "10 kva diesel generator", "10 kva diesel generator price") | ✅ 🔎 Capacitor bank panel / PFC ("لوحة مكثفات") | ✅ 🔎 40 kVA generator ("generator 40 kva", "40 kva generator") |
+| 11 (21–24 Dec) | ⏭ not written (the 18 Dec run was interrupted) · Chinese engine generators: worth it? | ⏭ Data centres: generator + UPS → covered by the 29 Dec server-room article | ⏭ AMF controllers: Deep Sea vs ComAp |
+| 12 (28–31 Dec) | 🔎 50 kVA diesel generator ("50 kva diesel generator", "50 kw diesel generator") | 🔎 Generator for server room ("server room generator system", "generator for server room") | 🔎 Diesel generator UAE: choosing a supplier ("diesel generator uae", "diesel generator dubai", "diesel generator supplier in uae") |
 
-Backlog (displaced by search-driven articles, use in a later free slot): Cold stores & restaurants · Generator earthing & protection · ⚠️ Importing a generator to Saudi Arabia (SASO, 60 Hz) · Why a generator won't start: 10 causes · Telecom & remote sites · ⚠️ Fuel tanks: capacity & requirements · Baudouin vs Perkins · Silent generators & residential noise · Synchronising: 1 × 1000 vs 2 × 500 kVA · Generators for factories (motor starting) · Solar + generator for farms.
+Backlog (displaced by search-driven articles, use in a later free slot): Generator buying guide 2027 · 30 generator FAQs · Cold stores & restaurants · Generator earthing & protection · ⚠️ Importing a generator to Saudi Arabia (SASO, 60 Hz) · Why a generator won't start: 10 causes · Telecom & remote sites · ⚠️ Fuel tanks: capacity & requirements · Baudouin vs Perkins · Silent generators & residential noise · Synchronising: 1 × 1000 vs 2 × 500 kVA · Generators for factories (motor starting) · Solar + generator for farms.
 
 Case studies (Socotra island, Etisalat/e& sites, …) are added as they arrive — need client permission to name them, plus real site photos.
