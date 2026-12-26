@@ -5,6 +5,7 @@ import { CtaBanner } from "@/components/cta-banner";
 import { CallButton, WhatsAppButton } from "@/components/cta-buttons";
 import { FaqBlock } from "@/components/faq-block";
 import { JsonLd } from "@/components/json-ld";
+import { LeadForm } from "@/components/lead-form";
 import { PageHero } from "@/components/page-hero";
 import { ProductCard } from "@/components/product-card";
 import { generatorImageForKva, withSizeImage } from "@/lib/generator-image";
@@ -171,7 +172,24 @@ export default async function GeneratorSizePage({ params }: Props) {
               {ar ? "قيم تقريبية لمعامل قدرة 0.8 وجهد 400 فولت؛ تُؤكَّد الأرقام النهائية حسب موديل المحرك في عرض السعر." : "Approximate values at 0.8 pf and 400 V; final figures are confirmed for the chosen engine model in your quotation."}
             </p>
           </div>
-          <div className="space-y-6 lg:col-span-5">
+          <div className="order-first space-y-6 lg:order-none lg:col-span-5">
+            <div id="quote" className="scroll-mt-28 rounded-3xl border border-brand-500/40 bg-surface p-6 sm:p-8">
+              <h2 className="text-2xl text-ink">{ar ? `سعر مولد ${kva} ك.ف.أ خلال 24 ساعة` : `Get a ${kva} kVA price in 24 hours`}</h2>
+              <p className="mt-2 text-sm leading-6 text-muted">
+                {ar
+                  ? "اسمك ورقمك فقط. نرسل لك خيارين أو ثلاثة بالمحرك والكانوبي ولوحة ATS على الواتساب أو بالهاتف."
+                  : "Just your name and number. We send two or three options with engine, canopy and ATS on WhatsApp or by phone."}
+              </p>
+              <div className="mt-5">
+                <LeadForm
+                  source="quote_form"
+                  minimal
+                  productName={ar ? `مولد ${kva} ك.ف.أ` : `${kva} kVA generator`}
+                  defaultMessage={ar ? `طلب عرض سعر: مولد ${kva} ك.ف.أ` : `Quote request: ${kva} kVA generator`}
+                  submitLabel={ar ? "أرسل لي السعر" : "Send me the price"}
+                />
+              </div>
+            </div>
             <div className="rounded-3xl border border-line bg-surface p-6 sm:p-8">
               <h2 className="text-2xl text-ink">{ar ? "لمن يناسب هذا الحجم؟" : "Who is this size for?"}</h2>
               <p className="mt-3 leading-7 text-muted">{ar ? `مولد ${kva} ك.ف.أ مناسب عادةً لـ${c.uses}.` : `A ${kva} kVA set typically powers ${c.uses}.`}</p>
@@ -219,7 +237,7 @@ export default async function GeneratorSizePage({ params }: Props) {
           </ul>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
             <WhatsAppButton location={`size_price_${kva}`} message={wa} label={ar ? `اطلب سعر مولد ${kva} ك.ف.أ خلال 24 ساعة` : `Get a ${kva} kVA quote in 24h`} />
-            <Link href="/contact" className="font-semibold text-brand-400 hover:underline">{ar ? "أو أرسل طلبك من نموذج التواصل ←" : "or send your request through the contact form →"}</Link>
+            <a href="#quote" className="font-semibold text-brand-400 hover:underline">{ar ? "أو اطلب السعر من النموذج ←" : "or request it with the quick form →"}</a>
           </div>
         </div>
       </section>

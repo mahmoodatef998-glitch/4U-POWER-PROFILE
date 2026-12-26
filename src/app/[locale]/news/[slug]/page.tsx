@@ -18,6 +18,17 @@ import { buildMetadata, localeUrl, ORG_ID } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import { formatDate, type Locale } from "@/lib/utils";
 
+/** Splits a markdown body just before its n-th "## " heading (the mid-article CTA goes there); no split if it has fewer. */
+function splitAtHeading(md: string, n: number): [string, string] {
+  let idx = -1;
+  for (let i = 0, from = 0; i < n; i++) {
+    idx = md.indexOf("\n## ", from);
+    if (idx < 0) return [md, ""];
+    from = idx + 1;
+  }
+  return [md.slice(0, idx), md.slice(idx + 1)];
+}
+
 export const revalidate = 1800;
 export const dynamicParams = true;
 
@@ -94,7 +105,38 @@ export default async function NewsPostPage({ params }: Props) {
                 <Image src={p.cover_image} alt={title} fill priority sizes="(min-width:1024px) 60vw, 100vw" className="object-cover" />
               </div>
             )}
-            <Markdown source={autoLink(ar ? p.body_ar : p.body_en, locale)} />
+            {(() => {
+              const [before, after] = splitAtHeading(autoLink(ar ? p.body_ar : p.body_en, locale), 3);
+              return (
+                <>
+                  <Markdown source={before} />
+                  {after && (
+                    <>
+                      <aside aria-label={ar ? "مساعدة في اختيار المقاس" : "Help choosing a size"} className="my-10 rounded-3xl border border-brand-500/40 bg-surface p-6 sm:p-8">
+                        <p className="text-lg font-extrabold text-ink">{ar ? "مش متأكد من المقاس المناسب لك؟" : "Not sure which size you need?"}</p>
+                        <p className="mt-2 leading-7 text-muted">
+                          {ar
+                            ? "أرسل قائمة الأحمال أو المعدات التي تريد تشغيلها على الواتساب، ويرد عليك مهندس خلال ساعة العمل بالمقاس المناسب، ونرسل عرض السعر خلال 24 ساعة."
+                            : "Send your load list or the equipment you need to run on WhatsApp. An engineer replies within the working hour with the right size, and the quotation follows within 24 hours."}
+                        </p>
+                        <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
+                          <WhatsAppButton
+                            location="article_mid"
+                            message={ar ? `مرحباً، قرأت مقال "${title}" وأحتاج مساعدة في اختيار مولد.` : `Hello, I read "${title}" and need help choosing a generator.`}
+                            label={ar ? "اسأل مهندساً على الواتساب" : "Ask an engineer on WhatsApp"}
+                          />
+                          <Link href="/calculator" className="inline-flex items-center gap-2 text-sm font-bold text-brand-400 hover:underline">
+                            {t("cta.tryCalculator")}
+                            <ArrowRight className="flip-rtl size-4" aria-hidden />
+                          </Link>
+                        </div>
+                      </aside>
+                      <Markdown source={after} />
+                    </>
+                  )}
+                </>
+              );
+            })()}
             <section aria-labelledby="ask-title" className="mt-14 rounded-3xl border border-line bg-surface p-6 sm:p-8">
               <h2 id="ask-title" className="text-2xl">{ar ? "اسأل مهندساً" : "Ask an engineer"}</h2>
               <p className="mt-2 text-muted">
